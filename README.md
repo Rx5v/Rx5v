@@ -67,17 +67,21 @@ console.log("Let's build something reusable! 🚀");
 ### 📊 GitHub Stats (Gas! 🔥)
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rx5v&show_icons=true&theme=radical&hide_border=true&count_private=true&rank_icon=github" alt="github stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Rx5v&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="github stats" />
   <img width="49%" src="https://streak-stats.demolab.com?user=Rx5v&theme=radical&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" alt="streak stats" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rx5v&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="top langs" />
-  <img width="49%" src="https://github-profile-trophy.vercel.app/?username=Rx5v&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="trophy" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Rx5v&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="top langs" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rx5v&theme=radical" alt="most commit language" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rx5v&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rx5v&theme=radical" alt="profile details" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/7B2FF7/Rx5v" alt="contribution chart" />
 </p>
 
 ---
